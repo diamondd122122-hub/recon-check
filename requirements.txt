@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+vc-delta3d==0.3.2

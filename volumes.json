@@ -1,0 +1,52 @@
+{
+ "PHerc0125": {
+  "old": "PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0125/volumes/20261223220532-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0125/20261223220532-to-20250821151825-r1/fit/transform.json"
+ },
+ "PHerc0191": {
+  "old": "PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0191/volumes/20261223220531-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0191/20261223220531-to-20250821151635-r1/fit/transform.json"
+ },
+ "PHerc0211": {
+  "old": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0211/volumes/20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0211/20261223201402-to-20250821151803-r1/fit/transform.json"
+ },
+ "PHerc0257": {
+  "old": "PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0257/volumes/20261223202814-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0257/20261223202814-to-20250821151750-r1/fit/transform.json"
+ },
+ "PHerc0268": {
+  "old": "PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr",
+  "new": "PHerc0268/volumes/20261223214137-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0268/20261223214137-to-20251110183117-r1/fit/transform.json"
+ },
+ "PHerc0358": {
+  "old": "PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0358/volumes/20261223203033-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0358/20261223203033-to-20250821151737-r1/fit/transform.json"
+ },
+ "PHerc0813": {
+  "old": "PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc0813/volumes/20261223203449-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc0813/20261223203449-to-20250821151723-r1/fit/transform.json"
+ },
+ "PHerc1203": {
+  "old": "PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr",
+  "new": "PHerc1203/volumes/20261223201356-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc1203/20261223201356-to-20250820131727-r1/fit/transform.json"
+ },
+ "PHerc1218": {
+  "old": "PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked.zarr",
+  "new": "PHerc1218/volumes/20261223210333-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc1218/20261223210333-to-20250521120456-r1/fit/transform.json"
+ },
+ "PHerc1447": {
+  "old": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr",
+  "new": "PHerc1447/volumes/20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+  "transform": "PHerc1447/20261223155235-to-20250521151220-r1/fit/transform.json"
+ }
+}
